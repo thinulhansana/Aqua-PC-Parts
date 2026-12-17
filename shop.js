@@ -2449,7 +2449,7 @@ th{background:#071138;color:#ffc000}
     if (typeof fetch === "function" && /^https?:/i.test(window.location.protocol)) {
       const endpoints = [
         "/api/tickets?id=" + encodeURIComponent(code),
-        "https://aquapcsolutions.yyth.workers.dev/api/tickets?id=" + encodeURIComponent(code),
+        "https://aquapcservices.pages.dev/api/tickets?id=" + encodeURIComponent(code),
       ];
       for (const ep of endpoints) {
         try {

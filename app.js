@@ -5,7 +5,7 @@
     siteName: "Aqua PC Parts",
     whatsappPhone: "94788194535",
     whatsappDirectBase: "https://wa.me/94788194535",
-    mainSiteUrl: "https://aquapcsolutions.yyth.workers.dev/",
+    mainSiteUrl: "https://aquapcservices.pages.dev/",
     totalItems: 0,
     usedTotalItems: 0,
     brandNewTotalItems: 0,
@@ -46,7 +46,7 @@
   const isSameHostSubpath = window.location.pathname.includes("/aqua-pc-parts");
   const MAIN_SITE_BASE = isSameHostSubpath
     ? "/"
-    : catalog.mainSiteUrl || "https://aquapcsolutions.yyth.workers.dev/";
+    : catalog.mainSiteUrl || "https://aquapcservices.pages.dev/";
 
   function mainSiteHref(path) {
     const cleanPath = path.startsWith("/") ? path.slice(1) : path;

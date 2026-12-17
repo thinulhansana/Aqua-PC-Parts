@@ -69,7 +69,7 @@
   }
 
   // ── Main site links / footer ────────────────────────────────────────────────
-  const mainBase = (catalog.mainSiteUrl || "https://aquapcsolutions.yyth.workers.dev/").replace(/\/$/, "");
+  const mainBase = (catalog.mainSiteUrl || "https://aquapcservices.pages.dev/").replace(/\/$/, "");
   const mainLink = $("#main-site-link");
   if (mainLink) mainLink.href = mainBase + "/";
 

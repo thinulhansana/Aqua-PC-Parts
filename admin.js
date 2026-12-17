@@ -10,7 +10,7 @@
     siteName: "Aqua PC Parts",
     whatsappPhone: "94788194535",
     whatsappDirectBase: "https://wa.me/94788194535",
-    mainSiteUrl: "https://aquapcsolutions.yyth.workers.dev/",
+    mainSiteUrl: "https://aquapcservices.pages.dev/",
     usedSections: [],
     brandNewSections: [],
     sections: [],
@@ -89,7 +89,7 @@
     }
   }
 
-  const CLOUD_CATALOG_FALLBACK = "https://aquapcsolutions.yyth.workers.dev/api/catalog";
+  const CLOUD_CATALOG_FALLBACK = "https://aquapcservices.pages.dev/api/catalog";
   async function fetchCatalogApi(options) {
     try {
       const r = await fetch("/api/catalog", options);
@@ -277,7 +277,7 @@
       siteName: catalog.siteName || "Aqua PC Parts",
       whatsappPhone: catalog.whatsappPhone || "94788194535",
       whatsappDirectBase: catalog.whatsappDirectBase || "https://wa.me/94788194535",
-      mainSiteUrl: catalog.mainSiteUrl || "https://aquapcsolutions.yyth.workers.dev/",
+      mainSiteUrl: catalog.mainSiteUrl || "https://aquapcservices.pages.dev/",
       markupLkr: catalog.markupLkr || 2000,
       totalItems: catalog.totalItems,
       usedTotalItems: catalog.usedTotalItems,
@@ -1156,7 +1156,7 @@
       siteName: catalog.siteName || "Aqua PC Parts",
       whatsappPhone: catalog.whatsappPhone || "94788194535",
       whatsappDirectBase: catalog.whatsappDirectBase || "https://wa.me/94788194535",
-      mainSiteUrl: catalog.mainSiteUrl || "https://aquapcsolutions.yyth.workers.dev/",
+      mainSiteUrl: catalog.mainSiteUrl || "https://aquapcservices.pages.dev/",
       markupLkr: catalog.markupLkr || 2000,
       totalItems: catalog.totalItems,
       usedTotalItems: catalog.usedTotalItems,
@@ -1361,7 +1361,7 @@
   }
 
   // ── Tab 4: Meta Facebook Page & Instagram Promoter ──────────────────────────
-  const META_MAIN_SITE = "https://aquapcsolutions.yyth.workers.dev";
+  const META_MAIN_SITE = "https://aquapcservices.pages.dev";
   const META_ASSET_BASE = META_MAIN_SITE + "/marketing";
   const CLOUD_META_PUBLISH_FALLBACK = META_MAIN_SITE + "/api/meta/publish";
   const META_FEED_URL = META_MAIN_SITE + "/api/meta/catalog";
@@ -1395,14 +1395,14 @@
   const META_TEMPLATES = {
     ecosystem: {
       format: "image",
-      link: "https://aquapcsolutions.yyth.workers.dev",
+      link: "https://aquapcservices.pages.dev",
       image: META_ASSET_BASE + "/ecosystem-launch-1x1.jpg",
       video: META_ASSET_BASE + "/ecosystem-reel-9x16.mp4",
       caption: [
         "🚀 SRI LANKA'S COMPLETE PC HARDWARE, 3D BUILD & LAB ECOSYSTEM IS LIVE!",
         "",
         "1️⃣ Hardware Superstore (1,731+ Parts — 310+ Used & 1,421+ Brand New):",
-        "👉 https://aquapcparts.pages.dev",
+        "👉 https://aquapcparts.shop",
         "• Filter GPUs by game (Valorant / GTA V / Cyberpunk)",
         "• Instant Trade-In Swap Estimator (+10% Bonus)",
         "",
@@ -1411,7 +1411,7 @@
         "• Real-time 3D WebGL PC builder + 4K Spec Poster export + Direct Buy link",
         "",
         "3️⃣ Precision ESD Lab, Repairs & QR Bench Tracker:",
-        "👉 https://aquapcsolutions.yyth.workers.dev",
+        "👉 https://aquapcservices.pages.dev",
         "• Thermal Overhaul (LKR 2,500) | Board Diagnostics (From LKR 4,500)",
         "",
         "🇱🇰 Embilipitiya Workshop Pickup OR Island-Wide ESD-Safe Courier!",
@@ -1422,7 +1422,7 @@
     },
     "product-promo": {
       format: "video",
-      link: "https://aquapcparts.pages.dev",
+      link: "https://aquapcparts.shop",
       image: META_ASSET_BASE + "/ecosystem-launch-1x1.jpg",
       video: META_ASSET_BASE + "/ecosystem-reel-9x16.mp4",
       caption: [
@@ -1436,9 +1436,9 @@
         "✅ Same-day thermal overhauls, board-level diagnostics & QR bench tracking",
         "",
         "🇱🇰 Island-wide ESD-safe courier or Embilipitiya workshop pickup.",
-        "🛒 Shop: https://aquapcparts.pages.dev",
+        "🛒 Shop: https://aquapcparts.shop",
         "🧊 Build in 3D: https://aquapc3dportal.pages.dev",
-        "🛠️ Book lab service: https://aquapcsolutions.yyth.workers.dev/services",
+        "🛠️ Book lab service: https://aquapcservices.pages.dev/services",
         "💬 WhatsApp: +94 78 819 4535 · https://wa.me/94788194535",
         "",
         "#AquaPCSolutions #AquaPCParts #SriLankaGaming #PCBuildSL #CustomPCSriLanka #Embilipitiya",
@@ -1446,7 +1446,7 @@
     },
     "gpu-drop": {
       format: "image",
-      link: "https://aquapcparts.pages.dev/used-parts.html?category=vga-cards",
+      link: "https://aquapcparts.shop/used-parts.html?category=vga-cards",
       image: META_ASSET_BASE + "/drops/drop-01-used-gpu-1x1.png",
       video: "",
       caption: [
@@ -1457,7 +1457,7 @@
         "✅ Instant Trade-In Swap Estimator (+10% Bonus on your old GPU!)",
         "",
         "💎 Filter GPUs under LKR 35,000 or by game (Valorant, GTA V, Cyberpunk):",
-        "👉 https://aquapcparts.pages.dev/used-parts.html?category=vga-cards",
+        "👉 https://aquapcparts.shop/used-parts.html?category=vga-cards",
         "",
         "📦 Island-Wide Shockproof Anti-Static Delivery or Embilipitiya Pickup.",
         "💬 WhatsApp for live test video & stock: +94 78 819 4535",
@@ -1486,7 +1486,7 @@
     },
     "upgrade-kits": {
       format: "image",
-      link: "https://aquapcparts.pages.dev/pc-builder.html#upgrade-combo-kits",
+      link: "https://aquapcparts.shop/pc-builder.html#upgrade-combo-kits",
       image: META_ASSET_BASE + "/drops/drop-04-custom-bundle-1x1.png",
       video: "",
       caption: [
@@ -1498,7 +1498,7 @@
         "• Budget Student Core i5 4th Gen + H81 + 8GB DDR3 Kit",
         "",
         "🛠️ Configure yours + apply +10% Trade-In Swap Credit:",
-        "👉 https://aquapcparts.pages.dev/pc-builder.html#upgrade-combo-kits",
+        "👉 https://aquapcparts.shop/pc-builder.html#upgrade-combo-kits",
         "💬 WhatsApp Workshop Fitting (+LKR 1,500): +94 78 819 4535",
         "",
         "#PCUpgradeSriLanka #RyzenSriLanka #Intel14thGen #AquaPCParts #PCBuilderLK",
@@ -1506,7 +1506,7 @@
     },
     "brand-new": {
       format: "image",
-      link: "https://aquapcparts.pages.dev/brand-new-parts.html",
+      link: "https://aquapcparts.shop/brand-new-parts.html",
       image: META_ASSET_BASE + "/drops/drop-02-monitor-1x1.png",
       video: "",
       caption: [
@@ -1515,8 +1515,8 @@
         "Looking for 120Hz/144Hz IPS gaming monitors, Ryzen 7000/9000 processors, NVMe Gen4 SSDs, or 80+ Gold PSUs with full official warranty?",
         "Browse 1,421+ Brand New SKUs matched against top Colombo retail prices — delivered fast from Embilipitiya anywhere in Sri Lanka!",
         "",
-        "🖥️ Brand New Store 👉 https://aquapcparts.pages.dev/brand-new-parts.html",
-        "📍 Lab & Repairs 👉 https://aquapcsolutions.yyth.workers.dev/services",
+        "🖥️ Brand New Store 👉 https://aquapcparts.shop/brand-new-parts.html",
+        "📍 Lab & Repairs 👉 https://aquapcservices.pages.dev/services",
         "💬 WhatsApp / Call: +94 78 819 4535",
         "",
         "#BrandNewPCSL #GamingMonitorSriLanka #AquaPCParts #ColomboTech #KandyTech #Embilipitiya",
@@ -1537,7 +1537,7 @@
                 name: it.name,
                 price: it.price,
                 warranty: it.warranty || (isNew ? "Official Warranty" : "06 Months Testing Warranty"),
-                image: it.image || "https://aquapcsolutions.yyth.workers.dev/logo.jpg",
+                image: it.image || "https://aquapcservices.pages.dev/logo.jpg",
                 secId: sec.id,
                 isNew,
               });
@@ -1577,8 +1577,8 @@
       const item = metaCatalogIndex.find((x) => x.id === selId) || metaCatalogIndex[0];
       if (!item) return;
       const basePage = item.isNew
-        ? "https://aquapcparts.pages.dev/brand-new-parts.html"
-        : "https://aquapcparts.pages.dev/used-parts.html";
+        ? "https://aquapcparts.shop/brand-new-parts.html"
+        : "https://aquapcparts.shop/used-parts.html";
       const targetUrl =
         basePage + "?category=" + encodeURIComponent(item.secId) + "&q=" + encodeURIComponent(item.name.slice(0, 50));
       if (metaLinkInput) metaLinkInput.value = targetUrl;

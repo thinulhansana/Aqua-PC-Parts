@@ -1,4 +1,4 @@
-const CACHE_VERSION = "aqua-pc-parts-v10";
+const CACHE_VERSION = "aqua-pc-parts-v11";
 const SHELL_ASSETS = [
   "/",
   "/index.html",

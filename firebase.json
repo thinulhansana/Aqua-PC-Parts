@@ -14,8 +14,10 @@
         "supportEmail": "thinulhansana0411@gmail.com",
         "authorizedRedirectUris": [
           "https://gen-lang-client-0299022095.firebaseapp.com/__/auth/handler",
+          "https://aquapcparts.shop/__/auth/handler",
+          "https://www.aquapcparts.shop/__/auth/handler",
           "https://aquapcparts.pages.dev/__/auth/handler",
-          "https://aquapcsolutions.yyth.workers.dev/__/auth/handler"
+          "https://aquapcservices.pages.dev/__/auth/handler"
         ]
       }
     }

@@ -1,6 +1,6 @@
 # Aqua PC Parts — Official Hardware Storefront
 
-Standalone static website for **Aqua PC Parts** (`aquapcparts`), the dedicated PC components & accessories storefront for **Aqua PC Solutions** (`https://aquapcsolutions.yyth.workers.dev/`).
+Standalone static website for **Aqua PC Parts** (`aquapcparts`), the dedicated PC components & accessories storefront for **Aqua PC Solutions** (`https://aquapcservices.pages.dev/`).
 
 ## Features
 
@@ -18,5 +18,5 @@ Deploy directly as static files to **Cloudflare Pages** (`aquapcparts`), **GitHu
 
 - **Workshop**: Embilipitiya, Sri Lanka
 - **Hotline / WhatsApp**: +94 78 819 4535
-- **Main Site**: [https://aquapcsolutions.yyth.workers.dev/](https://aquapcsolutions.yyth.workers.dev/)
+- **Main Site**: [https://aquapcservices.pages.dev/](https://aquapcservices.pages.dev/)
 

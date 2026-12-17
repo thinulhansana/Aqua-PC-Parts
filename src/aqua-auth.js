@@ -26,12 +26,17 @@ function ensureFirebase() {
     fbAuth = authMod;
     fbFirestore = firestoreMod;
 
-    const runtimeFirebaseConfig =
-      typeof window !== "undefined" &&
-      window.location &&
-      window.location.hostname === "aquapcparts.pages.dev"
-        ? { ...firebaseConfig, authDomain: "aquapcparts.pages.dev" }
-        : firebaseConfig;
+    const runtimeHost =
+      typeof window !== "undefined" && window.location
+        ? window.location.hostname
+        : "";
+    const isCustomAuthHost =
+      runtimeHost === "aquapcparts.shop" ||
+      runtimeHost === "www.aquapcparts.shop" ||
+      runtimeHost === "aquapcparts.pages.dev";
+    const runtimeFirebaseConfig = isCustomAuthHost
+      ? { ...firebaseConfig, authDomain: runtimeHost }
+      : firebaseConfig;
 
     app = appMod.initializeApp(runtimeFirebaseConfig);
     const bootSiteKey =
@@ -413,7 +418,7 @@ const FULFILL_LABELS = {
 };
 
 const WHATSAPP_PHONE = "94788194535";
-const MAIN_SITE_ACCOUNT_URL = "https://aquapcsolutions.yyth.workers.dev/account";
+const MAIN_SITE_ACCOUNT_URL = "https://aquapcservices.pages.dev/account";
 
 const state = {
   ready: false,
@@ -2806,7 +2811,7 @@ function renderModalContent() {
         '<a href="https://policies.google.com/terms" target="_blank" rel="noopener noreferrer">Terms</a></p>'
         : "") +
       '<div class="aqua-auth-foot">' +
-      '<a href="https://aquapcsolutions.yyth.workers.dev/" target="_blank" rel="noopener noreferrer">Aqua PC Solutions Main Site ↗</a>' +
+      '<a href="https://aquapcservices.pages.dev/" target="_blank" rel="noopener noreferrer">Aqua PC Solutions Main Site ↗</a>' +
       '<a href="./admin.html" class="aqua-staff-link">Store Admin Console →</a>' +
       "</div>" +
       "</div>";
